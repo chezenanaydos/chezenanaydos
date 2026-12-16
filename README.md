@@ -1,1 +1,1 @@
-<img alt="bop" src="BOP! BOP!.gif" width="100%">
+<img alt="bop" src="bop!.gif" width="100%">
